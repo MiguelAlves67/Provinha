@@ -1,0 +1,44 @@
+.foto{
+    width: 270px;
+    margin-left: 800px;
+}
+
+.botao{
+    justify-items: center;
+    height: 70px;
+    width: 500px;
+    border-radius: 9px;
+    border-width: 1px;
+    margin-left: 700px;
+}
+
+.continuar{
+    border-radius: 40px;
+    margin-top: 20px;
+    display: flex;
+    margin-bottom: 500px;
+    margin-left: 700px;
+    background-color: rgb(255, 247, 0);
+    height: 50px;
+    width: 500px;
+}
+
+
+.parag{
+    text-align: center;
+    font-size: medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.h1{
+    text-align: center;
+}
+
+.parag2{
+    margin-left: 500px;
+
+}
+
+.parag3{
+    margin-left: 500px;
+}
